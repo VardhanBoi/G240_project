@@ -1,0 +1,12 @@
+{
+  "psi": {
+    "trip_hours": 0.05385277501194321,
+    "distance_from_shore_km": 3.4984843345100733,
+    "crew": 0.04967503242342855,
+    "wave_height_m": 0.021821848944750574,
+    "water_temp_c": 0.039127212372966846,
+    "net_length_m": 0.028393308058378496
+  },
+  "most_drifted_feature": "distance_from_shore_km",
+  "bins": 10
+}

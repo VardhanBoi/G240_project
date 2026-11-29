@@ -1,0 +1,12 @@
+{
+  "mae_v1_on_check": 72.72996222259813,
+  "mae_v2_on_check": 53.24513724299167,
+  "improvement": 0.26790643613935883,
+  "decision": "promote",
+  "min_improvement": 0.05,
+  "check_rows": 90,
+  "v2_train_rows": 1210,
+  "v2_version": 2,
+  "v2_run_id": "a3098139985e4ae1ad97397d3ca7bb89",
+  "champion_version": 2
+}
