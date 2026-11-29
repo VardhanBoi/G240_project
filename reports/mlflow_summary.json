@@ -1,0 +1,13 @@
+{
+  "run_id": "bdfe840e75054f71815bdc00a6aaff49",
+  "version": 1,
+  "best_experiment": {
+    "name": "ridge_a1",
+    "model": "ridge",
+    "params": {
+      "alpha": 1.0
+    }
+  },
+  "mae_valid": 19.964754319660663,
+  "data_sha256": "174ade9fd4ececed8e75209506dab5e7f3e537500b8946df8b7744d3784351e0"
+}
