@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  clean:
+    cmd: python scripts/clean_data.py
+    deps:
+    - path: data/raw/train.csv
+      hash: md5
+      md5: 142e2bd292733e039b41de691e68cb40
+      size: 71379
+    - path: reports/data_findings.json
+      hash: md5
+      md5: 2c89ddc6a9a77fb90fd6b3d7b85776d7
+      size: 1748
+    - path: scripts/clean_data.py
+      hash: md5
+      md5: d6123215a50cff415a171cc100e8069a
+      size: 815
+    - path: src/fishcatch/cleaning.py
+      hash: md5
+      md5: 728922a17ac88940dc4f6d8e08b1a2be
+      size: 1904
+    - path: src/fishcatch/data_checks.py
+      hash: md5
+      md5: 50cd7182e6308d5119afa2fe8465d546
+      size: 9560
+    outs:
+    - path: data/processed/train_clean.csv
+      hash: md5
+      md5: 18e7008972e3017aa1aaf9c6424fa28d
+      size: 71936

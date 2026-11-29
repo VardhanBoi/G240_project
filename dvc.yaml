@@ -1,0 +1,11 @@
+stages:
+  clean:
+    cmd: python scripts/clean_data.py
+    deps:
+      - scripts/clean_data.py
+      - src/fishcatch/cleaning.py
+      - src/fishcatch/data_checks.py
+      - data/raw/train.csv
+      - reports/data_findings.json
+    outs:
+      - data/processed/train_clean.csv

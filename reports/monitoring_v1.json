@@ -1,0 +1,9 @@
+{
+  "mae_later_overall": 73.42684438603237,
+  "mae_by_group": {
+    "Lagoon": 34.128318261200306,
+    "North Jetty": 34.17664948573056,
+    "South Jetty": 156.8843570249816
+  },
+  "worst_served_group": "South Jetty"
+}
