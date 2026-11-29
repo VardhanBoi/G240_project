@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# data is tracked by DVC (dvc add writes data/raw/.gitignore itself)
+/data/processed/
+# MLflow model files (mlflow.db itself IS committed)
+mlruns/
+mlartifacts/
+.DS_Store

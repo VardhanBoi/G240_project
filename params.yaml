@@ -1,0 +1,43 @@
+# All settings live here. Code reads this file with yaml.safe_load (see src/fishcatch/config.py)
+paths:
+  train_csv: data/raw/train.csv
+  later_csv: data/raw/later.csv
+  holdout_csv: data/raw/holdout_features.csv
+  findings_json: reports/data_findings.json
+  psi_json: reports/psi.json
+  monitoring_v1_json: reports/monitoring_v1.json
+  monitoring_json: reports/monitoring.json
+  mlflow_summary_json: reports/mlflow_summary.json
+  predictions_csv: predictions/holdout_predictions.csv
+  model_path: models/model.joblib
+
+data:
+  id_col: record_id
+  date_col: date
+  target: catch_kg
+  numeric: [trip_hours, distance_from_shore_km, crew, wave_height_m, water_temp_c, net_length_m]
+  categorical: [boat, harbour]
+  group_col: harbour
+  categories:
+    boat: [country_boat, motorised, trawler]
+    harbour: [North Jetty, South Jetty, Lagoon]
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: catch-prediction
+  model_name: catch-model
+  alias: champion
+
+training:
+  valid_fraction: 0.2
+  random_state: 42
+  experiments:
+    - {name: ridge_a1, model: ridge, params: {alpha: 1.0}}
+    - {name: rf_100_d8, model: random_forest, params: {n_estimators: 100, max_depth: 8, min_samples_leaf: 3}}
+    - {name: rf_300_d12, model: random_forest, params: {n_estimators: 300, max_depth: 12, min_samples_leaf: 2}}
+    - {name: gbr_200, model: gradient_boosting, params: {n_estimators: 200, learning_rate: 0.05, max_depth: 3}}
+
+monitoring:
+  psi_bins: 10
+  later_train_fraction: 0.7
+  promotion_min_improvement: 0.05

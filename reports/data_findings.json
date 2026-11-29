@@ -1,0 +1,76 @@
+{
+  "spelling_variants": {
+    "present": true,
+    "items": [
+      {
+        "column": "boat",
+        "true_levels": 3,
+        "raw_levels": 19,
+        "levels": [
+          "country_boat",
+          "motorised",
+          "trawler"
+        ],
+        "variants": {
+          " country_boat": "country_boat",
+          " motorised": "motorised",
+          " trawler": "trawler",
+          "COUNTRY_BOAT": "country_boat",
+          "Country_Boat": "country_boat",
+          "MOTORISED": "motorised",
+          "Motorised": "motorised",
+          "TRAWLER": "trawler",
+          "Trawler": "trawler",
+          "cou.": "country_boat",
+          "country boat": "country_boat",
+          "country_boat ": "country_boat",
+          "mot.": "motorised",
+          "motorised ": "motorised",
+          "tra.": "trawler",
+          "trawler ": "trawler"
+        }
+      }
+    ]
+  },
+  "duplicate_rows": {
+    "present": false,
+    "count": 0,
+    "count_ignoring_id": 0
+  },
+  "leaking_column": {
+    "present": false,
+    "columns": [],
+    "missing_from_holdout": [],
+    "high_corr_with_target": []
+  },
+  "sentinel_value": {
+    "present": false,
+    "items": []
+  },
+  "unit_mixup": {
+    "present": true,
+    "items": [
+      {
+        "group_col": "harbour",
+        "group_value": "Lagoon",
+        "column": "trip_hours",
+        "factor": 60,
+        "direction": "larger",
+        "median_ratio": 56.186
+      }
+    ]
+  },
+  "stuck_sensor": {
+    "present": false,
+    "items": []
+  },
+  "target_typos": {
+    "present": true,
+    "count": 13,
+    "factor": 10,
+    "threshold": 1898.0,
+    "gap_below": 619.3,
+    "max_typo": 4696.0
+  },
+  "rows_in_train": 1000
+}
